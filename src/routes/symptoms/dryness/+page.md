@@ -31,7 +31,7 @@ This constellation of symptoms has a clinical name: Genitourinary Syndrome of Me
 
 Here's something crucial to understand: <Cite id="gsm-review-2015" tooltip="Kim HK, et al. The Recent Review of the Genitourinary Syndrome of Menopause. Journal of Menopausal Medicine. 2015;21(2):65-71."><strong>unlike <a href="/symptoms/hot-flashes">hot flashes</a>, these symptoms rarely resolve on their own.</strong></Cite>
 
-Hot flashes, for many women, eventually ease as the body adapts to stable postmenopausal hormone levels. Urogenital symptoms tend to go the other way—left untreated, they often progress. The tissues become thinner and less resilient over time, not more.
+Hot flashes, for many women, eventually ease as the body adapts to stable postmenopausal hormone levels. Urogenital symptoms tend to go the other way—left untreated, they often get worse, as the tissues grow thinner and less resilient over time.
 
 This isn't something to "wait out." If you have these symptoms, they deserve attention now, not later.
 

@@ -58,7 +58,7 @@ That's the hormones talking. You're still in there.
 
 ## What Actually Helps
 
-**[Hormone therapy](/support/hormone-therapy)** can be effective for perimenopausal depression, particularly when symptoms are clearly tied to the menstrual cycle or hormonal changes. Stabilizing estrogen levels calms the chaos that's driving mood symptoms. <Cite id="ht-depression-meta-2026" tooltip="Li Y, et al. Efficacy and Safety of Menopausal Hormone Therapy for Depressive Symptoms in Perimenopausal Women: A Systematic Review and Meta-Analysis. Journal of Affective Disorders. 2026;409:121892.">I'll be honest about the size of the effect, though: in a review of a dozen randomized trials, the benefit over placebo was small and the certainty limited—worth trying, not a guarantee.</Cite>
+**[Hormone therapy](/support/hormone-therapy)** can be effective for perimenopausal depression, particularly when symptoms are clearly tied to the menstrual cycle or hormonal changes. Steadier estrogen levels may calm some of the chaos behind mood symptoms. <Cite id="ht-depression-meta-2026" tooltip="Li Y, et al. Efficacy and Safety of Menopausal Hormone Therapy for Depressive Symptoms in Perimenopausal Women: A Systematic Review and Meta-Analysis. Journal of Affective Disorders. 2026;409:121892.">I'll be honest about the size of the effect, though: in a review of a dozen randomized trials, the benefit over placebo was small and the certainty limited—worth trying, not a guarantee.</Cite>
 
 **Antidepressants** (SSRIs, SNRIs) help many women. They work through different mechanisms than hormones and can be used alone or together. Some also help with [hot flashes](/symptoms/hot-flashes). More on this in [Beyond Hormones](/support/beyond-hormones).
 

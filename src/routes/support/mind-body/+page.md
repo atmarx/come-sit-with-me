@@ -54,7 +54,7 @@ CBT is well-established for [depression](/symptoms/mood), [anxiety](/symptoms/mo
 - Strong evidence base
 
 **CBT for hot flashes:**
-- Doesn't necessarily reduce hot flash frequency
+- Less consistent at cutting how often hot flashes happen
 - <Cite id="cbt-menopause" tooltip="Ayers B, et al. Effectiveness of Group and Self-Help Cognitive Behavior Therapy in Reducing Problematic Menopausal Hot Flushes and Night Sweats (MENOS 2). Menopause. 2012;19(7):749-759.">Does reduce how much they bother you—in the MENOS 2 trial, both group and self-help formats significantly improved how problematic women rated their flushes</Cite>
 - Teaches coping strategies, relaxation techniques
 - Changes the relationship with symptoms

@@ -34,7 +34,7 @@ The odds of depression are about 40% higher during perimenopause than before. I 
 </Card>
 
 <Card href="/symptoms/brain-fog" title="Brain Fog & Memory">
-When words escape you and thoughts scatter. The research shows this is real, it has causes, and for most women, it improves.
+When words escape you and thoughts scatter. The research shows this is real, it has causes, and for many women, it improves.
 </Card>
 
 <Card href="/symptoms/libido" title="Sexual Desire & Libido">

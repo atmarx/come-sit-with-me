@@ -66,7 +66,7 @@ Your experience of perimenopause depends on your unique combination of:
 - Your baseline [hormone levels](/whats-happening/hormonal-landscape) and sensitivity
 - Your [brain's particular receptor patterns](/whats-happening/brain)
 - Your stress history and cortisol patterns
-- Your gut microbiome (yes, really—it affects how you process hormones)
+- Your gut microbiome (yes, really—early research suggests it shapes how you process hormones)
 - Your genetics, including your mother's experience
 - Your overall health, [sleep](/symptoms/sleep-wont-come), movement, nutrition
 - What else is happening in your life

@@ -70,7 +70,7 @@ Start with <strong>scalp thinning</strong>. <Cite id="fphl-pathophysiology-2018"
 
 But it's not only your scalp:
 - **Eyebrows and eyelashes** can thin too—quieter than scalp loss but real, and meaningful if your brows have always been part of your face
-- **Increased facial hair**: As estrogen drops relative to androgens, some women notice more growth along the jawline, chin, or upper lip
+- **Increased facial hair**: Some women notice more growth along the jawline, chin, or upper lip—usually put down to estrogen falling relative to androgens
 - **Changed texture**: Scalp hair may become drier, coarser, or even curlier than it's ever been—the follicle itself changes with hormonal shifts
 - **Slower growth**: The hair cycle lengthens; it takes longer to grow back
 

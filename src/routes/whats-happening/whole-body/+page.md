@@ -12,7 +12,7 @@ heroAlt: Concentric ripples expanding outward in still water
 
 If it feels like everything is changing at once, that's because it is.
 
-Estrogen isn't just a reproductive hormone. It has receptors in over 400 tissues throughout your body—your heart, your bones, your brain, your skin, your eyes, your gut, your joints. Every one of those tissues is responding to the hormonal shifts of perimenopause.
+Estrogen isn't just a reproductive hormone. It has receptors in tissues throughout your body—your heart, your bones, your brain, your skin, your eyes, your gut, your joints. Each of those tissues can feel the hormonal shifts of perimenopause.
 
 This isn't a malfunction. It's a whole-body recalibration. But knowing what's happening can help you understand why you feel the way you do—and what deserves attention.
 
@@ -52,7 +52,7 @@ I've written more about this in [What Your Brain Is Doing](/whats-happening/brai
 
 [Brain fog](/symptoms/brain-fog) is real. Word-finding difficulties are real. The feeling that you're not as sharp as you used to be—real.
 
-The reassuring news: for most women, cognitive function stabilizes and often improves once you reach stable postmenopause. The chaos of the transition is often harder than the destination.
+The reassuring news: for many women, cognitive function settles once you reach stable postmenopause. The chaos of the transition is often harder than the destination.
 
 ## Your Eyes
 
@@ -64,11 +64,11 @@ This is one of those symptoms that often gets overlooked. Sex hormones play a pa
 
 Your mouth is estrogen-sensitive, and almost no one talks about it.
 
-Salivary glands have estrogen receptors. As estrogen levels change, saliva production can decrease—a condition called dry mouth (xerostomia). This matters more than it sounds: saliva buffers acid, carries antimicrobial proteins, remineralizes tooth enamel between meals, and maintains the balance of the oral microbiome. Less saliva means a more acidic environment, less enamel protection, and conditions more favorable to the bacteria that cause cavities. Dentists notice the pattern—cavity rates climb after 45—but the hormonal connection is rarely made on either side of the exam room.
+Salivary glands have estrogen receptors. As estrogen levels change, saliva production can decrease—a condition called dry mouth (xerostomia). This matters more than it sounds: saliva buffers acid, carries antimicrobial proteins, remineralizes tooth enamel between meals, and maintains the balance of the oral microbiome. Less saliva means a more acidic environment, less enamel protection, and conditions more favorable to the bacteria that cause cavities. Some dentists notice cavity rates climbing after 45, but the possible hormonal connection rarely comes up on either side of the exam room.
 
 Gum tissue is also estrogen-sensitive. Hormonal shifts can heighten the inflammatory response in gum tissue, which may mean new tenderness or bleeding independent of any change in your dental care routine.
 
-Burning mouth syndrome—a chronic burning or scalding sensation in the mouth, lips, or tongue without any visible cause—is diagnosed significantly more often in perimenopausal and postmenopausal women. If this has started happening to you, it has a name and a recognized mechanism. It isn't in your head.
+Burning mouth syndrome—a chronic burning or scalding sensation in the mouth, lips, or tongue without any visible cause—is diagnosed significantly more often in perimenopausal and postmenopausal women. If this has started happening to you, it has a name, hormones may be part of it, and it isn't in your head.
 
 <Cite id="oral-microbiome-sedghi-2021" tooltip="Sedghi L, et al. The Oral Microbiome: Role of Key Organisms and Complex Networks in Oral Health and Disease. Periodontology 2000. 2021;87(1):107-131.">What lives in your mouth doesn't always stay there. Researchers describe three ways oral infection can reach the rest of the body—bacteria slipping into the bloodstream, microbial toxins circulating, and the inflammation your immune system mounts in response. And the road runs both ways: disease elsewhere in the body can change the oral microbiome too.</Cite> For deep reading on the oral ecosystem and what actually protects it, <a href="https://keepyourteeth.org">Keep Your Teeth</a> goes there specifically.
 

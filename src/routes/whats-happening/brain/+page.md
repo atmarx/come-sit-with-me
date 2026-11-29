@@ -14,7 +14,7 @@ If you've ever been mid-conversation when the heat rose through you like a wave�
 
 For decades, hot flashes were dismissed as mysterious, psychosomatic, "just something that happens." But science has started catching up to what your body already knew. And the best explanation so far points to a tiny cluster of neurons deep in your brain.
 
-## The Discovery That Changed Everything
+## A Discovery in the Hypothalamus
 
 In the early 2000s, researchers discovered a group of neurons in the hypothalamus that they named **KNDy neurons** (for kisspeptin, neurokinin B, and dynorphin—the signaling molecules they use).
 
@@ -44,11 +44,11 @@ Here's something else we're learning—and I'll be honest that the research is s
 
 **FSH itself may directly affect mood.**
 
-We used to think depression and anxiety during perimenopause were simply due to estrogen changes. But newer studies (2024-2025) suggest that rising FSH—independent of estrogen levels—correlates with depressive symptoms.
+We used to think depression and anxiety during perimenopause were simply due to estrogen changes. But newer studies (2024-2025) suggest that rising FSH—independent of estrogen levels—is linked to depressive symptoms.
 
-What we know:
+What the research shows so far:
 - <Cite id="swan-major-depression-2011" tooltip="Bromberger JT, et al. Major Depression During and After the Menopausal Transition: Study of Women's Health Across the Nation (SWAN). Psychological Medicine. 2011;41(9):1879-1888.">In one SWAN site's study of 221 women, major depression was two to four times more likely during perimenopause or early postmenopause than before it</Cite>
-- The longer your perimenopause lasts, the higher your risk
+- A longer perimenopause may mean a higher risk
 - Interestingly, a *rapid* rise in FSH may actually be protective—a shorter transition seems easier on mood
 - <Cite id="anxiety-perimenopause" tooltip="Bromberger JT, Epperson CN. Depression During and After the Perimenopause: Impact of Hormones, Genetics, and Environmental Determinants of Disease. Obstetrics and Gynecology Clinics of North America. 2018;45(4):663-678.">Women with a history of severe premenstrual mood symptoms are at higher risk of depression during perimenopause</Cite>
 

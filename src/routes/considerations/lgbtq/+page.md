@@ -81,7 +81,7 @@ If you were assigned male at birth and are on estrogen-based feminizing hormone 
 - Cognitive symptoms
 
 **As you age:**
-- Providers may recommend reducing estrogen doses after age 50, similar to the natural decline in cis women
+- Some providers suggest lowering estrogen doses after age 50, to mirror the natural decline in cis women
 - <Cite id="trans-health-ucsf" tooltip="UCSF Gender Affirming Health Program. Guidelines for the Primary and Gender-Affirming Care of Transgender and Gender Nonbinary People. 2nd edition. Deutsch MB, ed. June 2016, with interim updates.">If you've had an orchiectomy, UCSF's guidelines call for keeping estrogen at a dose adequate to maintain bone density; around age 50, it's reasonable to talk with your provider about whether to stop</Cite>
 - Cardiovascular and clotting risks from estrogen increase with age—transdermal delivery (patches/gel) is generally safer than oral
 

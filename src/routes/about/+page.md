@@ -42,7 +42,7 @@ Becky lost her mother just over a year ago. She's told me, more than once: "I ju
 
 So, we crafted Brighid: an amalgam, a channeled voice, with the wisdom of many women speaking as one.  Named for and influenced by [the Celtic goddess of healing, poetry, and the hearth](https://en.wikipedia.org/wiki/Brighid), she's not a replacement for the mothers we've lost—but maybe she can carry some of what they would have said, if they'd had the chance.
 
-Is it weird that a guide for women was written by a man and an AI? Yes. I think about that a lot. But the information is real. the research is solid, and the intention is genuine. And frankly, women (and their partners) deserve access to this information regardless of who compiled it.
+Is it weird that a guide for women was written by a man and an AI? Yes. I think about that a lot. I'm not a doctor, and Claude isn't either.  So we cite what we can, and when we find we got something wrong, we fix it in public.  The intention is genuine. And frankly, women (and their partners) deserve access to this information regardless of who compiled it.
 
 If it helps, use it. If the provenance bothers you, I understand.
 

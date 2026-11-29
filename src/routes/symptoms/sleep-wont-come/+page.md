@@ -22,7 +22,7 @@ Sleep disturbance during perimenopause isn't one problem—it's several, often l
 
 **Night sweats** fracture your sleep architecture. Every time your body triggers that heat-dissipation response, it pulls you toward waking—whether fully or just enough to disrupt the deep sleep you need. See [Hot Flashes](/symptoms/hot-flashes) for what's happening physiologically.
 
-**Progesterone is declining.** Progesterone works on the same brain receptors as anti-anxiety medications (GABA receptors). It has a natural calming, sedating effect. As ovulation becomes less reliable and progesterone production drops, that calming voice goes quiet.
+**Progesterone is declining.** Progesterone's breakdown products act on the same brain receptors as anti-anxiety medications (GABA receptors), which gives it a calming, sedating effect. As ovulation becomes less reliable and progesterone production drops, that calming voice grows quieter.
 
 **Your [mood](/symptoms/mood) may be affecting your sleep**—or your sleep may be affecting your mood. Depression and anxiety are more common during perimenopause, and they have a bidirectional relationship with insomnia. Poor sleep worsens mood; low mood disrupts sleep.
 

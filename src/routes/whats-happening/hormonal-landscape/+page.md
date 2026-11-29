@@ -30,7 +30,7 @@ This is your primary estrogen, produced by the follicles in your ovaries. During
 
 - It doesn't decline in a straight line—it fluctuates wildly
 - Some cycles, it spikes higher than it ever did in your twenties
-- It affects over 400 different tissues in your body—your [brain](/whats-happening/brain), bones, heart, skin, eyes, and more
+- It acts on tissues throughout your body—your [brain](/whats-happening/brain), bones, heart, skin, eyes, and more
 - The *fluctuation* itself causes symptoms, not just the level
 
 ### Progesterone — The Calming Voice That Goes Quiet
@@ -47,20 +47,20 @@ Your pituitary gland produces FSH to tell your ovaries to develop follicles. Whe
 
 What you should know:
 
-- FSH starts rising about 6 years before your final period
-- After menopause, your FSH will be about 14 times higher than a man's
+- FSH can start rising about 6 years before your final period
+- After menopause, your FSH can be about 14 times higher than a man's
 - **A single FSH test tells you almost nothing**—levels swing dramatically from day to day, week to week
 - Emerging research suggests FSH itself may directly affect your [mood](/symptoms/mood), independent of estrogen
 
 ### LH (Luteinizing Hormone) — The Ovulation Trigger
 
-LH surges to trigger ovulation. During perimenopause, it also rises overall and may contribute to [cognitive symptoms](/symptoms/brain-fog)—particularly verbal memory and word-finding.
+LH surges to trigger ovulation. During perimenopause, it also rises overall, and it may contribute to [cognitive symptoms](/symptoms/brain-fog)—particularly verbal memory and word-finding.
 
 ### The Supporting Cast
 
 **Inhibin B** declines early in the transition. It normally tells FSH to calm down, so when it drops, FSH rises faster.
 
-**AMH (Anti-Müllerian Hormone)** reflects your remaining egg supply. It's actually a better predictor of how close you are to menopause than FSH—but most doctors don't test it routinely.
+**AMH (Anti-Müllerian Hormone)** reflects your remaining egg supply. It may be a better predictor of how close you are to menopause than FSH—but many doctors don't test it routinely.
 
 ## Where Are You in This Journey?
 

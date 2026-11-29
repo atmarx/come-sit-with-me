@@ -18,9 +18,9 @@ It's real. It's physiological. And we're finally starting to understand why it h
 
 ## What's Actually Happening
 
-Deep in your brain, in a region called the hypothalamus, there's a thermostat. Normally, it tolerates a range of temperatures—about 0.4°C—before deciding you're too hot or too cold.
+Deep in your brain, in a region called the hypothalamus, there's a thermostat. Normally, it tolerates a small range of temperatures—a fraction of a degree—before deciding you're too hot or too cold.
 
-During perimenopause, that range shrinks to nearly nothing.
+In women with hot flashes, that range seems to shrink to nearly nothing.
 
 Why? <Cite id="kndy-thermoregulation-2013" tooltip="Rance NE, et al. Modulation of Body Temperature and LH Secretion by Hypothalamic KNDy (Kisspeptin, Neurokinin B and Dynorphin) Neurons. Frontiers in Neuroendocrinology. 2013;34(3):211-227.">Because of neurons called <a href="/whats-happening/brain">KNDy neurons</a> that signal directly to your thermostat, as far as the research can tell.  They appear to relay estrogen signals to your temperature control center: women with hot flashes have a lower threshold for sweating, and in rats, losing estrogen shifts the comfort zone downward.</Cite> <Cite id="kndy-circuit-mouse-2018" tooltip="Padilla SL, et al. A Neural Circuit Underlying the Generation of Hot Flushes. Cell Reports. 2018;24(2):271-277. Mouse study.">In a mouse study, switching these neurons on set off flushing, and blocking their neurokinin B signal in that temperature region stopped it.  Mice aren't women, but the researchers concluded this contributes to hot flushes after sex hormones fall away.</Cite>
 
@@ -60,7 +60,7 @@ This is why treating hot flashes isn't vanity. It's about being able to function
 
 I won't go into full detail here—that's in [Support Options](/support)—but briefly:
 
-**[Hormone therapy](/support/hormone-therapy)** remains the most effective treatment for hot flashes. Estrogen directly addresses the underlying mechanism.
+**[Hormone therapy](/support/hormone-therapy)** remains the most effective treatment for hot flashes. Estrogen works at the source, in the brain's thermostat.
 
 **NK3 receptor antagonists** (fezolinetant and elinzanetant) act on this same brain pathway directly, without estrogen.  With two FDA-approved options now available, this class has moved from "newer option" to established alternative.  More on this in [Beyond Hormones](/support/beyond-hormones).
 

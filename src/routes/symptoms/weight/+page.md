@@ -26,7 +26,7 @@ This isn't a failure of willpower. It's biology.
 
 ## Why This Happens
 
-**Estrogen affects fat distribution.** When estrogen was higher, your body preferentially stored fat in hips and thighs (the "pear" shape). As estrogen declines, fat redistributes to the abdomen (the "apple" shape). This shift happens regardless of total body weight.
+**Estrogen shapes fat distribution.** While estrogen was higher, your body tended to store fat in hips and thighs (the "pear" shape). As estrogen declines, more of it settles at the abdomen (the "apple" shape)—even if your total weight doesn't change.
 
 **Your metabolism actually changes.** <Cite id="visceral-fat-shift" tooltip="Lovejoy JC, et al. Increased Visceral Fat and Decreased Energy Expenditure During the Menopausal Transition. International Journal of Obesity. 2008;32(6):949-958.">Research shows activity energy expenditure drops significantly during perimenopause—in one study, activity counts dropped by half in the years leading up to menopause.</Cite> That's less movement, not the same movement burning less. <Cite id="visceral-fat-shift" tooltip="Lovejoy JC, et al. Increased Visceral Fat and Decreased Energy Expenditure During the Menopausal Transition. International Journal of Obesity. 2008;32(6):949-958.">The energy your body burns during sleep fell too—by 7.9% in the women who became postmenopausal, against 5.3% in those who stayed premenopausal.</Cite>
 
@@ -74,7 +74,7 @@ These aren't optional extras. Chronic sleep deprivation and chronic stress both 
 
 ### [Hormone therapy](/support/hormone-therapy)
 
-HT can help prevent the shift to visceral fat storage. Some research shows women on hormone therapy maintain more favorable fat distribution. This isn't the only reason to consider HT, but it's part of the picture.
+HT may help limit the shift to visceral fat. Some research suggests women on hormone therapy keep a more favorable fat distribution. This isn't the only reason to consider HT, but it's part of the picture.
 
 ## GLP-1 Agonists: The New Landscape
 

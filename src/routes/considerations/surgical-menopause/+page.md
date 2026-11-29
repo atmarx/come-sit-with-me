@@ -39,11 +39,11 @@ These risks are why hormone therapy is particularly important to consider for su
 
 ## Hormone Therapy in This Context
 
-The [timing hypothesis](/support/hormone-therapy) applies powerfully here. For women with surgical or premature menopause:
+If the [timing hypothesis](/support/hormone-therapy) holds, it applies with special force here. For women with surgical or premature menopause:
 
 **Benefits often outweigh risks.** When menopause occurs early, the calculus changes. You're not adding hormones to an aging body; you're replacing hormones your body was supposed to have for years more.
 
-**Higher doses may be needed.** Standard menopausal hormone therapy doses are designed for women around age 50-51. Younger women, and those with abrupt surgical menopause, often need higher doses for adequate symptom relief and health protection.
+**Higher doses may be needed.** Standard menopausal hormone therapy doses are designed for women around age 50-51. Younger women, and those with abrupt surgical menopause, sometimes need more for adequate symptom relief and health protection.
 
 **Continue at least until natural menopause age.** Most guidelines suggest continuing hormone therapy until around age 51 (the average age of natural menopause), then reassessing. You're replacing what should have been there, not adding something extra.
 

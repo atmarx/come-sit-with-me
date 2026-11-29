@@ -30,7 +30,7 @@ Earlier menopause means more years of living with lower estrogen—which affects
 - Black women report the **highest rates** of hot flashes and night sweats
 - Hispanic/Latina women also experience high rates
 - Asian women report lower rates
-- These differences persist even after adjusting for other factors
+- Some of these differences hold up even after adjusting for other factors
 
 **Duration of symptoms:**
 <Cite id="swan-vasomotor-duration-2015" tooltip="Avis NE, et al. Duration of Menopausal Vasomotor Symptoms Over the Menopause Transition. JAMA Internal Medicine. 2015;175(4):531-539.">The duration of hot flashes and night sweats varies dramatically. Among SWAN women with frequent symptoms:</Cite>
@@ -42,20 +42,20 @@ A decade of hot flashes is not the same experience as six years. This matters.
 
 **Other symptoms:**
 - Black and Latina women report more sleep disturbances and higher rates of depression during the transition
-- Asian women are more likely to report decreased libido
-- Vaginal dryness is most prevalent among Hispanic women in the SWAN data
+- Asian women may be more likely to report decreased libido
+- Hispanic women may report the most vaginal dryness
 
 ### Why These Differences?
 
 The reasons are complex and intertwined:
 
-**Biological factors.** There are genetic and physiological differences between populations that affect hormone metabolism, body composition, and symptom experience. These are real.
+**Biological factors.** Genetics and physiology may play a part—in how hormones are metabolized, in body composition, in how symptoms are felt.
 
 **Social determinants of health.** Chronic stress, discrimination, limited healthcare access, economic stress—these affect biology. Racism itself is a health issue that affects outcomes.
 
 **The research gap.** Medical research has historically centered white women. The "average" menopause experience described in textbooks may not represent your experience.
 
-When researchers in the SWAN study adjusted for factors like health status, weight, smoking, education, employment, and physical activity, some of the differences between groups narrowed or disappeared. This tells us that health disparities—not inherent biological destiny—drive much of the variation.
+When researchers in the SWAN study adjusted for factors like health status, weight, smoking, education, employment, and physical activity, some of the differences between groups narrowed or disappeared. That points to health disparities—not inherent biological destiny—as the driver of much of the variation.
 
 ## The Healthcare Problem
 

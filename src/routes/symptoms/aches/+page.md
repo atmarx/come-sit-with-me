@@ -37,7 +37,7 @@ This is the same hormonal story playing out in your joints that's playing out in
 
 **Hand and finger pain**: The small joints often hurt most; this can be mistaken for early arthritis.
 
-**Shoulder issues**: Frozen shoulder is significantly more common during perimenopause—another estrogen-linked condition.
+**Shoulder issues**: Frozen shoulder is most common in women in their 40s and 50s—possibly another estrogen-linked condition.
 
 **Knee and hip pain**: Weight-bearing joints take the hit as cartilage support decreases.
 
@@ -52,7 +52,7 @@ Women are often told joint pain is:
 - Not enough exercise
 - Too much exercise
 
-While some of these factors matter, the hormonal component is real and well-documented. Studies show joint pain increases significantly during the menopausal transition—more than would be expected from aging alone.
+Some of these factors matter, but hormones may be part of it too: studies suggest joint pain rises during the menopausal transition by more than aging alone would explain.
 
 If a man experienced this, we'd look for a medical cause. For women, it gets explained away. Don't accept that.
 

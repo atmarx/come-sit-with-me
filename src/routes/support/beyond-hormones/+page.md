@@ -38,7 +38,7 @@ For women who can't or won't take hormones but have significant hot flashes, thi
 
 - Dual NK1/NK3 receptor antagonist—blocks two pathways
 - <Cite id="elinzanetant-oasis" tooltip="Pinkerton JV, et al. Elinzanetant for the Treatment of Vasomotor Symptoms Associated With Menopause: OASIS 1 and 2 Randomized Clinical Trials. JAMA. 2024;332(16):1343-1354.">About two-thirds fewer moderate-to-severe hot flashes by week 12 in postmenopausal women (placebo brought a bit under half, which is why the trials matter)</Cite>
-- May also help [sleep](/symptoms/sleep-wont-come) and possibly [mood](/symptoms/mood) (it affects substance P, which is involved in pain and stress)
+- May also help [sleep](/symptoms/sleep-wont-come) and possibly [mood](/symptoms/mood) (its NK1 action blocks substance P, which is involved in pain and stress)
 - Can cause drowsiness—which is a feature if you have insomnia
 - Once daily, at bedtime
 - **Important:** <Cite id="lynkuet-label-2026" tooltip="Bayer HealthCare Pharmaceuticals. LYNKUET (elinzanetant) Prescribing Information. DailyMed.">The FDA label calls for baseline liver tests before you start</Cite>
@@ -77,7 +77,7 @@ Escitalopram (Lexapro), citalopram (Celexa), and desvenlafaxine (Pristiq) have s
 
 - Anticonvulsant used off-label for hot flashes
 - <Cite id="gabapentin-hot-flashes" tooltip="Guttuso T Jr, et al. Gabapentin's Effects on Hot Flashes in Postmenopausal Women: A Randomized Controlled Trial. Obstetrics & Gynecology. 2003;101(2):337-345.">Reduced hot flash frequency by 45% versus 29% with placebo in a randomized trial</Cite>
-- Particularly helpful for nighttime symptoms
+- May be particularly helpful for nighttime symptoms
 - May improve [sleep](/symptoms/sleep-wont-come) as a side benefit
 - Side effects: drowsiness, dizziness, weight gain
 - Often taken at bedtime
@@ -112,7 +112,7 @@ Antidepressants make sense when you have both [mood symptoms](/symptoms/mood) an
 
 Gabapentin is worth considering if your hot flashes are worst at night and you're also struggling with [sleep](/symptoms/sleep-wont-come).
 
-For [vaginal symptoms](/symptoms/dryness), ospemifene or vaginal moisturizers and lubricants are options—though for most women, local vaginal estrogen (which has minimal systemic absorption) is still the most effective treatment.
+For [vaginal symptoms](/symptoms/dryness), ospemifene or vaginal moisturizers and lubricants are options—though for many women, local vaginal estrogen is still the most effective option, and at low doses very little of it reaches the bloodstream.
 
 ## What NAMS/NCCIH Does NOT Recommend
 

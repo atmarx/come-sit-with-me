@@ -32,7 +32,7 @@ Research now points to specific neurons behind hot flashes. This isn't your imag
 </Card>
 
 <Card href="/whats-happening/whole-body" title="Your Whole Body">
-Estrogen receptors exist in over 400 tissues throughout your body. Your heart, bones, brain, skin, eyes. This is why everything feels like it's changing at once—because it is.
+Estrogen receptors have been found in tissues throughout your body. Your heart, bones, brain, skin, eyes. That's part of why it can feel like everything is changing at once.
 </Card>
 
 <Card href="/whats-happening/emotional-journey" title="The Emotional Journey" variant="secondary">
